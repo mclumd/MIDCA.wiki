@@ -1,3 +1,6 @@
+THIS SITE IS OBSOLETE. SEE INSTEAD https://github.com/colab2/MIDCA
+
+
 Welcome to the MIDCA wiki!
 
 The latest version of MIDCA is 1.4, please find the corresponding wiki here:
